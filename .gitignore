@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+*.pyc
+*.db
+.env
+backend/uploads/
+backend/backend/reports/
+*.mp3
+*.webm
+.vscode/
